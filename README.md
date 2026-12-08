@@ -6,7 +6,7 @@ This repository contains the scripts and input files required to repeat the anal
 
 ## Linux
 
-This folder contains the overall workflow (workflow.sh) and associated scripts required to repeat all analyses run in a bash environment, including read QC, metagenome assembly, binning, MAG taxonomic classification and clustering, phylogenetic reconstruction from the MAGs, and identification of proteins of interest.
+This folder contains the scripts required to repeat all analyses run in a bash environment, including an overall workflow (metagenomics_pipeline.sh) and associated scripts required for read QC, metagenome assembly, binning, MAG taxonomic classification and clustering, and an analytical workflow (ana_workflow.sh) used for phylogenetic reconstruction from the MAGs, and identification of proteins of interest.
 
 ## R
 
